@@ -8,7 +8,7 @@ Download: [tonica.zip](tonicA.zip)
 
 ## tonica mk2c
 Download: [tonica-mk2c.zip](tonicA-mk2c.zip)
-![preview](tonicA-mk2c-preview.jpg)
+![preview](tonica-mk2c-preview.jpg)
 
 ## dark0ne
 Download: [dark0ne.zip](dark0ne.zip)
