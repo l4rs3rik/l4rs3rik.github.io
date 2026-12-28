@@ -13,11 +13,3 @@ Download: [tonica-mk2c.zip](tonicA-mk2c.zip)
 ## dark0ne
 Download: [dark0ne.zip](dark0ne.zip)
 ![preview](dark0ne-preview.jpg)
-
-## silverbox
-Download: [silverbox.zip](silverbox.zip)
-![preview](silverbox-preview.jpg)
-
-## silverbox2
-Download: [silverbox2.zip](silverbox2.zip)
-![preview](silverbox2-preview.jpg)
